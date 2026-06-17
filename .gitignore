@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+
+# Virtual Environment
+venv/
+
+# Environment files
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# SQLite Database
+*.db
+*.sqlite
+*.sqlite3
+
+# FastAPI / Python cache
+.pytest_cache/
+.mypy_cache/
+
+# Node / React
+node_modules/
+dist/
+build/
+.vite/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+# Uploaded temporary files
+backend/temp_*

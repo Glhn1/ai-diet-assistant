@@ -1,0 +1,21 @@
+{
+  "name": "AI Destekli Akıllı Tarif Asistanı",
+  "short_name": "Sous-Chef AI",
+  "description": "Buzdolabı malzemelerinden kişiselleştirilmiş tarif, diyet planı ve alışveriş listesi oluşturan yapay zekâ destekli platform.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f9f6",
+  "theme_color": "#0f5238",
+  "lang": "tr-TR",
+  "categories": ["food", "health", "lifestyle"],
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
