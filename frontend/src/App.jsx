@@ -25,8 +25,8 @@ const getDefaultProfile = () => ({
 });
 
 function App() {
-  const [token, setToken] = useState(() => localStorage.getItem("token"));
-  const [user, setUser] = useState(() => getStoredUser());
+  const [token, setToken] = useState(null);
+  const [user, setUser] = useState(null);
   const userId = user?.id || null;
 
   const authHeader = token ? { Authorization: `Bearer ${token}` } : {};
@@ -533,7 +533,8 @@ function App() {
         <header className="topbar">
           <div className="search">🔍 Search recipes, ingredients...</div>
           <button className="logout-btn" onClick={handleLogout}>
-            Çıkış Yap ✕
+            <span>🚪</span>
+            Çıkış Yap
           </button>
         </header>
 
